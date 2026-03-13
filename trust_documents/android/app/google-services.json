@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "86286255875",
+    "project_id": "trustdocs-590a1",
+    "storage_bucket": "trustdocs-590a1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:86286255875:android:87d97505b0f31663344b36",
+        "android_client_info": {
+          "package_name": "com.example.trust_documents"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKlIW6OTxHQAwbAyz7-w6IB3BqwPUSwxc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
